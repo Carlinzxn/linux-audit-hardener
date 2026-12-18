@@ -5,8 +5,11 @@ Ferramenta modular em Bash e Python desenvolvida para automatizar a auditoria b�
 Objetivos do Projeto
 
 • Identificar binários com permissões especiais (SUID/SGID) potencialmente exploráveis.
+
 • Auditar configurações críticas do serviço SSH (/etc/ssh/sshd_config).
+
 • Mapear portas e serviços expostos localmente.
+
 • Gerar relatório técnico estruturado com recomendações de remediação.
 
 Tecnologias
