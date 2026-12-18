@@ -15,7 +15,9 @@ Objetivos do Projeto
 Tecnologias
 
 • Linux (Debian/Ubuntu)
+
 • Bash Scripting
+
 • Python 3
 
 Status
