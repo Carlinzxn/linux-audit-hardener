@@ -1,11 +1,20 @@
-# linux-audit-hardener
+Linux Audit & Hardener CLI
 
-Projeto de auditoria e hardening de sistemas Linux (foco em Blue Team / Purple Team).
+Ferramenta modular em Bash e Python desenvolvida para automatizar a auditoria básica de segurança e hardening em servidores Linux.
 
-## Estrutura
-- `scripts/` — automações principais em Bash/Python
-- `checks/` — verificações de configuração, permissões, serviços e rede
-- `reports/` — modelos e saídas de auditoria (sem dados sensíveis)
+Objetivos do Projeto
 
-## Status
-Em desenvolvimento — Mês 1 da imersão em Cibersegurança.
+• Identificar binários com permissões especiais (SUID/SGID) potencialmente exploráveis.
+• Auditar configurações críticas do serviço SSH (/etc/ssh/sshd_config).
+• Mapear portas e serviços expostos localmente.
+• Gerar relatório técnico estruturado com recomendações de remediação.
+
+Tecnologias
+
+• Linux (Debian/Ubuntu)
+• Bash Scripting
+• Python 3
+
+Status
+
+Em desenvolvimento — Módulo 1 (Fundações Linux e Automação).
