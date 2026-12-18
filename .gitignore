@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.DS_Store
+reports/*.json
+!reports/.gitkeep
